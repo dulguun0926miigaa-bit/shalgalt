@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@lms.mn",
+      "password": "123456",
+      "role": "ADMIN",
+      "active": true,
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "u2",
+      "name": "Bold Teacher",
+      "email": "teacher@lms.mn",
+      "password": "123456",
+      "role": "TEACHER",
+      "active": true,
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "u3",
+      "name": "Anu Student",
+      "email": "student@lms.mn",
+      "password": "123456",
+      "role": "STUDENT",
+      "active": true,
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "l3wriFjTkS4",
+      "name": "Dulguuntamir",
+      "email": "dulguun0926miigaa@gmail.com",
+      "password": "Dulguun0926",
+      "role": "STUDENT",
+      "active": true,
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "tM36FETmkmI",
+      "name": "Bazaraa Bagsh",
+      "email": "bazaraa@gmail.com",
+      "password": "Bazaraa",
+      "role": "STUDENT",
+      "active": true,
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "FAJJWN2W57o",
+      "name": "Bazaraa ",
+      "email": "bazaraabagsh@gmail.com",
+      "password": "Bazaraabagsh",
+      "role": "TEACHER",
+      "active": true,
+      "createdAt": "2026-05-01"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "React Fundamentals",
+      "description": "Components, props, state, hooks болон routing-ийн суурь ойлголтууд.",
+      "category": "Frontend",
+      "status": "active",
+      "teacherId": "u2",
+      "studentIds": [
+        "u3",
+        "l3wriFjTkS4"
+      ],
+      "createdAt": "2026-05-01"
+    },
+    {
+      "id": "c2",
+      "title": "REST API Basics",
+      "description": "JSON Server ашиглан CRUD урсгал, endpoint дизайн ойлгох.",
+      "category": "Backend",
+      "status": "active",
+      "teacherId": "u2",
+      "studentIds": [
+        "l3wriFjTkS4"
+      ],
+      "createdAt": "2026-05-01"
+    },
+    {
+      "title": "React",
+      "description": "Ene daalgavaraa hii",
+      "category": "Frontend",
+      "status": "active",
+      "id": "GE1UfFQLoHw",
+      "teacherId": "FAJJWN2W57o",
+      "studentIds": [
+        "l3wriFjTkS4"
+      ],
+      "createdAt": "2026-05-01"
+    },
+    {
+      "title": "MySQL",
+      "description": "ENIIG HIINE SHUU!!",
+      "category": "Database",
+      "status": "active",
+      "id": "RmKhKqrYFbw",
+      "teacherId": "FAJJWN2W57o",
+      "studentIds": [],
+      "createdAt": "2026-05-01"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "courseId": "c1",
+      "title": "Build a Counter",
+      "description": "useState ашиглан increment/decrement counter component хийх.",
+      "dueDate": "2026-05-12",
+      "status": "open",
+      "submissions": [
+        {
+          "studentId": "u3",
+          "content": "Github link: https://example.com/counter",
+          "submittedAt": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "title": "batabase",
+      "description": "eniig yaraltai hiiine uu",
+      "dueDate": "2026-04-29",
+      "status": "open",
+      "id": "-UvQfulwuxM",
+      "courseId": "RmKhKqrYFbw",
+      "submissions": [
+        {
+          "studentId": "l3wriFjTkS4",
+          "content": "oo har lai",
+          "submittedAt": "2026-05-01"
+        }
+      ]
+    }
+  ],
+  "grades": [
+    {
+      "id": "g1",
+      "courseId": "c1",
+      "assignmentId": "a1",
+      "studentId": "u3",
+      "teacherId": "u2",
+      "score": 92,
+      "feedback": "Hook-ийн хэрэглээ сайн байна.",
+      "updatedAt": "2026-05-01"
+    },
+    {
+      "id": "dKyN7NqR7ug",
+      "courseId": "RmKhKqrYFbw",
+      "assignmentId": "-UvQfulwuxM",
+      "studentId": "l3wriFjTkS4",
+      "score": 4,
+      "feedback": "h",
+      "teacherId": "FAJJWN2W57o",
+      "updatedAt": "2026-05-01"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "lms-react-exam",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "server": "json-server --watch db.json --port 4000",
+    "start": "concurrently \"npm run server\" \"npm run dev\"",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "json-server": "latest",
+    "concurrently": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {}
+}
